@@ -3,64 +3,104 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 
+export const metadata = {
+  title: "Impressum – Kyo Nails Frankfurt",
+  description: "Impressum und rechtliche Angaben von Kyo Nails Frankfurt.",
+};
+
 export default function ImpressumPage() {
   return (
     <>
       <Header />
-
       <main className="flex-grow main-with-header">
-        <div className="max-w-3xl mx-auto px-6 py-20">
-          <h1 className="font-title text-4xl uppercase tracking-wider mb-8 text-[var(--color-brand-gold)]">
-            Impressum
-          </h1>
+        {/* Page Hero */}
+        <div className="legal-page-hero">
+          <div className="legal-page-hero-inner">
+            <span className="section-subtitle">Rechtliches</span>
+            <h1 className="legal-page-title font-title">Impressum</h1>
+            <div className="section-decor mx-auto"></div>
+          </div>
+        </div>
 
-          <div className="space-y-6 text-sm text-[var(--color-text-main)] leading-relaxed">
-            <section>
-              <h2 className="text-lg font-semibold mb-2">Angaben gemäß § 5 TMG:</h2>
-              <p className="font-medium">Kyo Nails Studio</p>
-              <p>Oeder Weg 33</p>
-              <p>60318 Frankfurt am Main</p>
+        {/* Content */}
+        <div className="legal-page-body">
+          <div className="legal-page-content">
+
+            {/* Angaben */}
+            <section className="legal-section">
+              <h2 className="legal-section-title">Angaben gemäß § 5 TMG</h2>
+              <div className="legal-info-card">
+                <p className="legal-company">Kyo Nails</p>
+                <p>Oederweg 33</p>
+                <p>60318 Frankfurt am Main</p>
+              </div>
             </section>
 
-            <section>
-              <h2 className="text-lg font-semibold mb-2">Vertreten durch:</h2>
-              <p>Thanh Tung Trinh</p>
+            {/* Geschäftsführer */}
+            <section className="legal-section">
+              <h2 className="legal-section-title">Vertreten durch</h2>
+              <div className="legal-info-card">
+                <p>Geschäftsführer/-in: <strong>Van Chuong Do</strong></p>
+              </div>
             </section>
 
-            <section>
-              <h2 className="text-lg font-semibold mb-2">Kontakt:</h2>
-              <p>Telefon: +49 151 4161 9858</p>
-              <p>E-Mail: info@kyonails.de</p>
+            {/* Kontakt */}
+            <section className="legal-section">
+              <h2 className="legal-section-title">Kontakt</h2>
+              <div className="legal-info-card">
+                <p>
+                  Telefon:{" "}
+                  <a href="tel:+496926943712" className="legal-link">
+                    +49 (0)69 2694 3712
+                  </a>
+                </p>
+                <p>
+                  E-Mail:{" "}
+                  <a href="mailto:kyonailsffm@gmail.com" className="legal-link">
+                    kyonailsffm@gmail.com
+                  </a>
+                </p>
+              </div>
             </section>
 
-            <section>
-              <h2 className="text-lg font-semibold mb-2">Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:</h2>
-              <p>DE 123456789 (Muster)</p>
+            {/* Registereintrag */}
+            <section className="legal-section">
+              <h2 className="legal-section-title">Registereintrag</h2>
+              <div className="legal-info-card">
+                <p>Handelsregisternummer: <em className="text-[var(--color-text-muted)]">wird ergänzt</em></p>
+                <p>USt-ID-Nr.: <em className="text-[var(--color-text-muted)]">wird ergänzt</em></p>
+              </div>
             </section>
 
-            <section className="pt-6 border-t border-[var(--color-border)]">
-              <h2 className="text-lg font-semibold mb-2">Haftung für Inhalte</h2>
-              <p>
-                Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+            {/* Gewährleistung */}
+            <section className="legal-section">
+              <h2 className="legal-section-title">Gewährleistung</h2>
+              <p className="legal-text">
+                Die Inhalte dieser Website werden von verschiedensten Mitarbeitern sorgfältig recherchiert und zusammengestellt. Dennoch können Fehler und Irrtümer nicht ausgeschlossen werden.
               </p>
-              <p className="mt-2">
-                Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+              <p className="legal-text">
+                Sollten Ihnen irgendwelche Fehler oder Mängel an unseren Seiten auffallen, machen Sie uns bitte darauf aufmerksam. Auch Kritik und Verbesserungsvorschläge sind uns jederzeit willkommen.
               </p>
             </section>
 
-            <section className="pt-6 border-t border-[var(--color-border)]">
-              <h2 className="text-lg font-semibold mb-2">Haftung für Links</h2>
-              <p>
-                Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar.
-              </p>
-              <p className="mt-2">
-                Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
+            {/* Urheberrecht */}
+            <section className="legal-section">
+              <h2 className="legal-section-title">Urheberrecht</h2>
+              <p className="legal-text">
+                Copyright 2026 Kyonails Frankfurt am Main. Alle Rechte vorbehalten. Inhalt und Struktur der Kyonails Frankfurt am Main unterliegen dem Urheberrecht und anderen Gesetzen zum Schutz geistigen Eigentums. Die Verbreitung oder Veränderung des Inhalts dieser Seiten ist nicht gestattet, des Weiteren darf er weder zu kommerziellen Zwecken kopiert, noch Dritten zugänglich gemacht werden.
               </p>
             </section>
+
+            {/* Back link */}
+            <div className="legal-back">
+              <Link href="/" className="btn-book">
+                ← Zurück zur Startseite
+              </Link>
+            </div>
+
           </div>
         </div>
       </main>
-
       <Footer />
     </>
   );

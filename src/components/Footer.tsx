@@ -5,7 +5,7 @@ export default function Footer() {
   return (
     <footer className="footer mt-auto">
       <div className="footer-container">
-        
+
         {/* Main Footer Grid */}
         <div className="footer-top">
           {/* Column 1: Brand Info */}
@@ -18,74 +18,84 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Column 2: Navigation */}
+          {/* Column 2: Adresse */}
           <div>
-            <h4 className="footer-title">Navigation</h4>
+            <h4 className="footer-title">Adresse</h4>
             <ul className="footer-links">
+              <li className="footer-item footer-address-label">Filiale 1</li>
+              <li className="footer-item footer-address-text">Oederweg 33</li>
+              <li className="footer-item footer-address-text">60318 Frankfurt am Main</li>
+              <li className="footer-item footer-address-label" style={{ marginTop: "14px" }}>Filiale 2</li>
+              <li className="footer-item footer-address-text">Frankfurter Straße 104</li>
+              <li className="footer-item footer-address-text">61118 Bad Vilbel</li>
+            </ul>
+          </div>
+
+          {/* Column 3: Kontakt */}
+          <div>
+            <h4 className="footer-title">Kontakt</h4>
+            <ul className="footer-links">
+              <li className="footer-item footer-address-label">Frankfurt Filiale</li>
               <li className="footer-item">
-                <Link href="/" className="footer-link">Startseite</Link>
+                <a href="tel:+4906926943712" className="footer-link">
+                  Tel: 069 26 94 37 12
+                </a>
               </li>
               <li className="footer-item">
-                <Link href="/studio/oeder-weg" className="footer-link">Studio Oeder Weg</Link>
+                <a href="https://wa.me/4915208486888" className="footer-link" target="_blank" rel="noopener noreferrer">
+                  WhatsApp: 015208486888
+                </a>
+              </li>
+              <li className="footer-item footer-address-label" style={{ marginTop: "14px" }}>Bad Vilbel Filiale</li>
+              <li className="footer-item">
+                <a href="tel:+4915229104104" className="footer-link">
+                  Tel: 015229104104
+                </a>
               </li>
               <li className="footer-item">
-                <Link href="/studio/nordend" className="footer-link">Studio Nordend</Link>
+                <a href="https://wa.me/4915229104104" className="footer-link" target="_blank" rel="noopener noreferrer">
+                  WhatsApp: 015229104104
+                </a>
               </li>
             </ul>
           </div>
 
-          {/* Column 3: Studios */}
+          {/* Column 4: Öffnungszeiten */}
           <div>
-            <h4 className="footer-title">Unsere Studios</h4>
+            <h4 className="footer-title">Öffnungszeiten</h4>
             <ul className="footer-links">
-              <li className="footer-item">
-                <Link href="/studio/oeder-weg" className="footer-link flex items-center gap-2">
-                  <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="1.5">
-                    <path d="M8 1C5.24 1 3 3.14 3 5.78 3 9.5 8 15 8 15s5-5.5 5-9.22C13 3.14 10.76 1 8 1Z" />
-                    <circle cx="8" cy="5.8" r="1.8" />
-                  </svg>
-                  <span>Oeder Weg (Frankfurt)</span>
-                </Link>
+              <li className="footer-item footer-address-text">
+                Mo – Fr: 10:00 – 20:00 Uhr
               </li>
-              <li className="footer-item">
-                <Link href="/studio/nordend" className="footer-link flex items-center gap-2">
-                  <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="1.5">
-                    <path d="M8 1C5.24 1 3 3.14 3 5.78 3 9.5 8 15 8 15s5-5.5 5-9.22C13 3.14 10.76 1 8 1Z" />
-                    <circle cx="8" cy="5.8" r="1.8" />
-                  </svg>
-                  <span>Nordend (Frankfurt)</span>
-                </Link>
+              <li className="footer-item footer-address-text">
+                Samstag: 10:00 – 19:00 Uhr
               </li>
-            </ul>
-          </div>
-
-          {/* Column 4: Services */}
-          <div>
-            <h4 className="footer-title">Leistungen</h4>
-            <ul className="footer-links">
-              <li className="footer-item">
-                <Link href="/studio/oeder-weg" className="footer-link">Nagelstudio Frankfurt</Link>
-              </li>
-              <li className="footer-item">
-                <Link href="/studio/oeder-weg" className="footer-link">Russische Maniküre</Link>
-              </li>
-              <li className="footer-item">
-                <Link href="/studio/nordend" className="footer-link">Premium Pediküre</Link>
-              </li>
-              <li className="footer-item">
-                <Link href="/studio/nordend" className="footer-link">Wimpernlifting</Link>
+              <li className="footer-item footer-address-text" style={{ marginTop: "8px" }}>
+                Sonntag geschlossen
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Footer Bottom (Developer attribution) */}
+        {/* Footer Bottom */}
         <div className="footer-bottom">
-          <div>
-            <span>&copy; {new Date().getFullYear()} Kyo Nails. Webdesign vom </span>
-            <Link href="/" className="hover:text-[var(--color-brand-pink)] transition-colors font-medium">
-              Kyo Nails Team
-            </Link>
+          <div className="footer-bottom-left">
+            <span>&copy; 2026 Kyo Nails. Alle Rechte vorbehalten. Made by{" "}
+              <a
+                href="https://tutty-lab.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer-legal-link font-semibold hover:text-[var(--color-brand-pink)] transition-colors"
+              >
+                TuttyLab
+              </a>
+            </span>
+          </div>
+          <div className="footer-legal-links">
+            <Link href="/impressum" className="footer-legal-link">Impressum</Link>
+            <Link href="/datenschutz" className="footer-legal-link">Datenschutz</Link>
+            <Link href="/haftungsausschluss" className="footer-legal-link">Haftungsausschluss</Link>
+            <Link href="/agb" className="footer-legal-link">AGB/Widerrufsbelehrung</Link>
           </div>
         </div>
 

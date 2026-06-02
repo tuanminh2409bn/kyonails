@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import TeamCarousel from "@/components/TeamCarousel";
 
 export default function HomePage() {
   return (
@@ -10,7 +11,7 @@ export default function HomePage() {
       <Header transparent />
 
       <main className="flex-grow">
-        
+
         {/* HERO SECTION */}
         <section className="hero-home">
           {/* Ambient Glowing Lights */}
@@ -34,7 +35,6 @@ export default function HomePage() {
           <div className="sparkle-particle" style={{ left: "95%", width: "5px", height: "5px", animationDelay: "0.8s", animationDuration: "6s" }}></div>
 
           <div className="hero-video-container">
-            {/* Fallback to beautiful nail art background image */}
             <Image
               src="/images/green-gold-nageldesign.jpg"
               alt="Kyo Nails Frankfurt background"
@@ -52,13 +52,51 @@ export default function HomePage() {
             <p className="hero-description">
               Kreatives Nageldesign &amp; Wimpern-Styling in Frankfurt am Main.
             </p>
-            <div className="hero-btn-container">
-              <Link href="/studio/oeder-weg" className="hero-btn">
-                Oeder Weg Erkunden
-              </Link>
-              <Link href="/studio/nordend" className="hero-btn">
-                Nordend Erkunden
-              </Link>
+          </div>
+        </section>
+
+        {/* ABOUT US SECTION */}
+        <section className="about-home-section">
+          <div className="about-home-inner">
+            {/* Image with decorative border */}
+            <div className="about-home-img-outer">
+              <div className="about-home-img-deco" aria-hidden="true"></div>
+              <div className="about-home-img-wrap">
+                <Image
+                  src="/images/att.lyRVaGgbsIYf94__W3RHhX_CgoIMYDhlrtkI5VpcJRY.jpg"
+                  alt="Kyo Nails Studio Atmosphäre Frankfurt"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
+
+            {/* Text content */}
+            <div className="about-home-content">
+              <span className="section-subtitle">Über Uns</span>
+              <h2 className="section-title">Schönheit mit Leidenschaft</h2>
+              <div className="section-decor"></div>
+              <p className="about-home-text">
+                Willkommen bei Kyo Nails – Ihrem Premium-Studio für Nageldesign und Wimpern-Styling in Frankfurt am Main. Mit zwei exklusiven Standorten bieten wir Ihnen ein unvergessliches Beauty-Erlebnis in eleganter, entspannter Atmosphäre.
+              </p>
+              <p className="about-home-text">
+                Unsere zertifizierten Master-Stylistinnen beherrschen die russische Maniküre auf höchstem Niveau und setzen Ihre Wünsche mit Leidenschaft und Präzision um – für Ergebnisse, die begeistern und dauerhaft überzeugen.
+              </p>
+              <div className="about-home-stats">
+                <div className="about-stat">
+                  <span className="about-stat-num">5+</span>
+                  <span className="about-stat-label">Jahre Erfahrung</span>
+                </div>
+                <div className="about-stat">
+                  <span className="about-stat-num">2</span>
+                  <span className="about-stat-label">Exklusive Studios</span>
+                </div>
+                <div className="about-stat">
+                  <span className="about-stat-num">1k+</span>
+                  <span className="about-stat-label">Glückliche Kunden</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -72,11 +110,11 @@ export default function HomePage() {
           </div>
 
           <div className="studios-grid">
-            
+
             {/* Card 1: Oeder Weg */}
             <Link href="/studio/oeder-weg" className="studio-card group">
               <Image
-                src="/images/nageldesign-green-gold-frankfurt.jpg"
+                src="/images/nail1.jpeg"
                 alt="Kyo Nails Studio Oeder Weg"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -93,7 +131,7 @@ export default function HomePage() {
             {/* Card 2: Nordend */}
             <Link href="/studio/nordend" className="studio-card group">
               <Image
-                src="/images/nageldesign-blue-french-frankfurt.jpg"
+                src="/images/nail2.jpeg"
                 alt="Kyo Nails Studio Nordend"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -110,6 +148,18 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* TEAM SECTION */}
+        <section className="team-section">
+          <div className="team-container">
+            <div className="section-header">
+              <span className="section-subtitle">Unser Team</span>
+              <h2 className="section-title">Die Menschen hinter Kyo Nails</h2>
+              <div className="section-decor"></div>
+            </div>
+            <TeamCarousel />
+          </div>
+        </section>
+
         {/* BRAGGING/INFO SECTION */}
         <section className="info-brag-section">
           <div className="info-brag-card">
@@ -118,9 +168,9 @@ export default function HomePage() {
             </h3>
             <div className="info-brag-decor"></div>
             <p className="info-brag-text">
-              Bei Kyo Nails stehen Ihre Wünsche und das Wohlbefinden Ihrer Hände und Wimpern im Mittelpunkt. 
-              Unsere ausgebildeten Stylistinnen nutzen modernste Techniken wie die russische Maniküre und 
-              hochwertigste Gellacke, um Ihnen langanhaltende und atemberaubende Ergebnisse zu garantieren. 
+              Bei Kyo Nails stehen Ihre Wünsche und das Wohlbefinden Ihrer Hände und Wimpern im Mittelpunkt.
+              Unsere ausgebildeten Stylistinnen nutzen modernste Techniken wie die russische Maniküre und
+              hochwertigste Gellacke, um Ihnen langanhaltende und atemberaubende Ergebnisse zu garantieren.
               Genießen Sie eine Auszeit in entspannter Wohlfühlatmosphäre.
             </p>
           </div>

@@ -1,71 +1,143 @@
 import React from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Link from "next/link";
+
+export const metadata = {
+  title: "Datenschutz – Kyo Nails Frankfurt",
+  description: "Datenschutzerklärung von Kyo Nails Frankfurt.",
+};
 
 export default function DatenschutzPage() {
   return (
     <>
       <Header />
-
       <main className="flex-grow main-with-header">
-        <div className="max-w-3xl mx-auto px-6 py-20">
-          <h1 className="font-title text-4xl uppercase tracking-wider mb-8 text-[var(--color-brand-gold)]">
-            Datenschutzerklärung
-          </h1>
+        {/* Page Hero */}
+        <div className="legal-page-hero">
+          <div className="legal-page-hero-inner">
+            <span className="section-subtitle">Rechtliches</span>
+            <h1 className="legal-page-title font-title">Datenschutzerklärung</h1>
+            <div className="section-decor mx-auto"></div>
+          </div>
+        </div>
 
-          <div className="space-y-6 text-sm text-[var(--color-text-main)] leading-relaxed">
-            <section>
-              <h2 className="text-xl font-semibold mb-3 font-title text-[var(--color-brand-gold)]">1. Datenschutz auf einen Blick</h2>
-              <h3 className="font-semibold mt-2">Allgemeine Hinweise</h3>
-              <p>
-                Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können. Ausführliche Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem Text aufgeführten Datenschutzerklärung.
+        {/* Content */}
+        <div className="legal-page-body">
+          <div className="legal-page-content">
+
+            <section className="legal-section">
+              <h2 className="legal-section-title">Allgemeiner Hinweis und Pflichtinformationen</h2>
+              <h3 className="legal-subsection-title">Benennung der verantwortlichen Stelle</h3>
+              <p className="legal-text">
+                Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
               </p>
-            </section>
-
-            <section className="pt-6 border-t border-[var(--color-border)]">
-              <h2 className="text-xl font-semibold mb-3 font-title text-[var(--color-brand-gold)]">2. Allgemeine Hinweise und Pflichtinformationen</h2>
-              <h3 className="font-semibold mt-2">Verantwortliche Stelle</h3>
-              <p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
-              <div className="bg-[var(--color-nude-light)] p-4 rounded-lg my-2">
-                <p className="font-medium">Kyo Nails Studio</p>
-                <p>Oeder Weg 33</p>
+              <div className="legal-info-card">
+                <p className="legal-company">Kyo Nails</p>
+                <p>Van Chuong Do</p>
+                <p>Oederweg 33</p>
                 <p>60318 Frankfurt am Main</p>
-                <p>Telefon: +49 151 4161 9858</p>
-                <p>E-Mail: info@kyonails.de</p>
               </div>
-              <p className="mt-2">
-                Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten (z. B. Namen, E-Mail-Adressen o. Ä.) entscheidet.
+              <p className="legal-text">
+                Die verantwortliche Stelle entscheidet allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten (z.B. Namen, Kontaktdaten o. Ä.).
               </p>
             </section>
 
-            <section className="pt-6 border-t border-[var(--color-border)]">
-              <h2 className="text-xl font-semibold mb-3 font-title text-[var(--color-brand-gold)]">3. Datenerfassung auf unserer Website</h2>
-              <h3 className="font-semibold mt-2">Terminanfrage-Formular</h3>
-              <p>
-                Wenn Sie uns per Formular eine Terminanfrage zukommen lassen, werden Ihre Angaben aus dem Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
-              </p>
-              <p className="mt-2">
-                Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist.
+            <section className="legal-section">
+              <h2 className="legal-section-title">Widerruf Ihrer Einwilligung zur Datenverarbeitung</h2>
+              <p className="legal-text">
+                Nur mit Ihrer ausdrücklichen Einwilligung sind einige Vorgänge der Datenverarbeitung möglich. Ein Widerruf Ihrer bereits erteilten Einwilligung ist jederzeit möglich. Für den Widerruf genügt eine formlose Mitteilung per E-Mail. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.
               </p>
             </section>
 
-            <section className="pt-6 border-t border-[var(--color-border)]">
-              <h2 className="text-xl font-semibold mb-3 font-title text-[var(--color-brand-gold)]">4. Plugins und Tools</h2>
-              <h3 className="font-semibold mt-2">Google Maps</h3>
-              <p>
-                Diese Seite nutzt über eine API den Kartendienst Google Maps. Anbieter ist die Google Ireland Limited (&quot;Google&quot;), Gordon House, Barrow Street, Dublin 4, Irland.
-              </p>
-              <p className="mt-2">
-                Zur Nutzung der Funktionen von Google Maps ist es notwendig, Ihre IP-Adresse zu speichern. Diese Informationen werden in der Regel an einen Server von Google in den USA übertragen und dort gespeichert. Der Anbieter dieser Seite hat keinen Einfluss auf diese Datenübertragung.
-              </p>
-              <p className="mt-2">
-                Die Nutzung von Google Maps erfolgt im Interesse einer ansprechenden Darstellung unserer Online-Angebote und an einer leichten Auffindbarkeit der von uns auf der Website angegebenen Orte. Dies stellt ein berechtigtes Interesse im Sinne von Art. 6 Abs. 1 lit. f DSGVO dar.
+            <section className="legal-section">
+              <h2 className="legal-section-title">Recht auf Beschwerde bei der zuständigen Aufsichtsbehörde</h2>
+              <p className="legal-text">
+                Als Betroffener steht Ihnen im Falle eines datenschutzrechtlichen Verstoßes ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu. Zuständige Aufsichtsbehörde bezüglich datenschutzrechtlicher Fragen ist der Landesdatenschutzbeauftragte des Bundeslandes, in dem sich der Sitz unseres Unternehmens befindet. Der folgende Link stellt eine Liste der Datenschutzbeauftragten sowie deren Kontaktdaten bereit:{" "}
+                <a
+                  href="https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html"
+                  className="legal-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  bfdi.bund.de
+                </a>.
               </p>
             </section>
+
+            <section className="legal-section">
+              <h2 className="legal-section-title">Recht auf Datenübertragbarkeit</h2>
+              <p className="legal-text">
+                Ihnen steht das Recht zu, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines Vertrags automatisiert verarbeiten, an sich oder an Dritte aushändigen zu lassen. Die Bereitstellung erfolgt in einem maschinenlesbaren Format. Sofern Sie die direkte Übertragung der Daten an einen anderen Verantwortlichen verlangen, erfolgt dies nur, soweit es technisch machbar ist.
+              </p>
+            </section>
+
+            <section className="legal-section">
+              <h2 className="legal-section-title">Recht auf Auskunft, Berichtigung, Sperrung, Löschung</h2>
+              <p className="legal-text">
+                Sie haben jederzeit im Rahmen der geltenden gesetzlichen Bestimmungen das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, Herkunft der Daten, deren Empfänger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung, Sperrung oder Löschung dieser Daten. Diesbezüglich und auch zu weiteren Fragen zum Thema personenbezogene Daten können Sie sich jederzeit über die im Impressum aufgeführten Kontaktmöglichkeiten an uns wenden.
+              </p>
+            </section>
+
+            <section className="legal-section">
+              <h2 className="legal-section-title">SSL- bzw. TLS-Verschlüsselung</h2>
+              <p className="legal-text">
+                Aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte, die Sie an uns als Seitenbetreiber senden, nutzt unsere Website eine SSL-bzw. TLS-Verschlüsselung. Damit sind Daten, die Sie über diese Website übermitteln, für Dritte nicht mitlesbar. Sie erkennen eine verschlüsselte Verbindung an der „https://" Adresszeile Ihres Browsers und am Schloss-Symbol in der Browserzeile.
+              </p>
+            </section>
+
+            <section className="legal-section">
+              <h2 className="legal-section-title">Server-Log-Dateien</h2>
+              <p className="legal-text">
+                In Server-Log-Dateien erhebt und speichert der Provider der Website automatisch Informationen, die Ihr Browser automatisch an uns übermittelt. Dies sind:
+              </p>
+              <ul className="legal-list">
+                <li>Besuchte Seite auf unserer Domain</li>
+                <li>Datum und Uhrzeit der Serveranfrage</li>
+                <li>Browsertyp und Browserversion</li>
+                <li>Verwendetes Betriebssystem</li>
+                <li>Referrer URL</li>
+                <li>Hostname des zugreifenden Rechners</li>
+                <li>IP-Adresse</li>
+              </ul>
+              <p className="legal-text">
+                Es findet keine Zusammenführung dieser Daten mit anderen Datenquellen statt. Grundlage der Datenverarbeitung bildet Art. 6 Abs. 1 lit. b DSGVO, der die Verarbeitung von Daten zur Erfüllung eines Vertrags oder vorvertraglicher Maßnahmen gestattet.
+              </p>
+            </section>
+
+            <section className="legal-section">
+              <h2 className="legal-section-title">Kontaktformular</h2>
+              <p className="legal-text">
+                Per Kontaktformular übermittelte Daten werden einschließlich Ihrer Kontaktdaten gespeichert, um Ihre Anfrage bearbeiten zu können oder um für Anschlussfragen bereitzustehen. Eine Weitergabe dieser Daten findet ohne Ihre Einwilligung nicht statt.
+              </p>
+              <p className="legal-text">
+                Die Verarbeitung der in das Kontaktformular eingegebenen Daten erfolgt ausschließlich auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Ein Widerruf Ihrer bereits erteilten Einwilligung ist jederzeit möglich. Für den Widerruf genügt eine formlose Mitteilung per E-Mail. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitungsvorgänge bleibt vom Widerruf unberührt.
+              </p>
+            </section>
+
+            <section className="legal-section">
+              <h2 className="legal-section-title">Cookies</h2>
+              <p className="legal-text">
+                Unsere Website verwendet Cookies. Das sind kleine Textdateien, die Ihr Webbrowser auf Ihrem Endgerät speichert. Cookies helfen uns dabei, unser Angebot nutzerfreundlicher, effektiver und sicherer zu machen.
+              </p>
+              <p className="legal-text">
+                Einige Cookies sind „Session-Cookies." Solche Cookies werden nach Ende Ihrer Browser-Sitzung von selbst gelöscht. Hingegen bleiben andere Cookies auf Ihrem Endgerät bestehen, bis Sie diese selbst löschen. Solche Cookies helfen uns, Sie bei Rückkehr auf unserer Website wiederzuerkennen.
+              </p>
+              <p className="legal-text">
+                Mit einem modernen Webbrowser können Sie das Setzen von Cookies überwachen, einschränken oder unterbinden. Die Deaktivierung von Cookies kann eine eingeschränkte Funktionalität unserer Website zur Folge haben.
+              </p>
+            </section>
+
+            {/* Back link */}
+            <div className="legal-back">
+              <Link href="/" className="btn-book">
+                ← Zurück zur Startseite
+              </Link>
+            </div>
+
           </div>
         </div>
       </main>
-
       <Footer />
     </>
   );
